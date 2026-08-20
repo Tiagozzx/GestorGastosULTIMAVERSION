@@ -1,4 +1,4 @@
-<img width="436" height="882" alt="Mi Balance" src="https://github.com/user-attachments/assets/f41f0b80-3f0c-4d2d-88c6-ba46e4eb8df3" /># Aplicacion Gestor de Gastos
+Gestor de Gastos
 
 Proyecto desarrollado en Android Studio para la gestion de finanzas personales. La aplicacion permite registrar, organizar y visualizar gastos diarios de forma sencilla para llevar un control financiero.
 
