@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317175201174",
+    "project_id": "gestorgastos-43260025",
+    "storage_bucket": "gestorgastos-43260025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317175201174:android:0223020aa3e159359471b7",
+        "android_client_info": {
+          "package_name": "com.example.gestorgastos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRgKc9ERP_uVckRkGiMTjvwZHBKU3Q4YA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
